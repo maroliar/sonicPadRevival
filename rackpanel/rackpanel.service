@@ -1,0 +1,18 @@
+[Unit]
+Description=Rack panel (GTK, X fbdev) on the Sonic Pad screen
+After=network-online.target systemd-user-sessions.service
+Wants=network-online.target
+Conflicts=getty@tty1.service
+
+[Service]
+User=sonic
+PAMName=login
+TTYPath=/dev/tty1
+StandardInput=tty
+Environment=RACKPANEL_CFG=/etc/rackpanel.json
+ExecStart=/usr/bin/xinit /opt/rackpanel/session.sh -- :0 vt1 -nolisten tcp -nocursor -keeptty
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

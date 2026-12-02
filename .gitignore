@@ -1,0 +1,9 @@
+secrets/
+__pycache__/
+# private docs in pt-BR (passwords, IPs, tokens)
+LEIAME.md
+# Creality's official photo (their copyright) and unmasked screenshots
+docs/img/sonicpad-original-creality.png
+docs/img/pagina-*.png
+# old layout, kept locally only
+rackpanel/versoes/

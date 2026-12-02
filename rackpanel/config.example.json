@@ -1,0 +1,78 @@
+{
+  "proxmox": {
+    "url": "https://proxmox-hsq.local:8006",
+    "token": "homeassistant@pve!ha-hsq=PASTE_TOKEN_SECRET_HERE"
+  },
+  "homeassistant": {
+    "url": "http://homeassistant-hsq.local:8123",
+    "token": "PASTE_A_HOME_ASSISTANT_LONG_LIVED_TOKEN_HERE",
+    "entities": {
+      "srv_w": "sensor.grillplats_plug_power",
+      "srv_kwh": "sensor.grillplats_plug_energy",
+      "pve_temp": "sensor.proxmox_cpu_temperature",
+      "owrt_temp": "sensor.openwrt_hsq_temperature",
+      "virgin_temp": "sensor.virgin_hub_transceiver_temp_c",
+      "wan": "sensor.openwrt_hsq_mwan_wan_status",
+      "wan_lat": "sensor.openwrt_hsq_mwan_wan_latency",
+      "wan_loss": "sensor.openwrt_hsq_mwan_wan_packet_loss",
+      "wan4g": "sensor.openwrt_hsq_mwan_wan4g_status",
+      "wan4g_lat": "sensor.openwrt_hsq_mwan_wan4g_latency",
+      "policy": "sensor.openwrt_hsq_mwan_policy_ipv4_failover",
+      "wan_rx": "sensor.openwrt_hsq_wan_rx_rate",
+      "wan_tx": "sensor.openwrt_hsq_wan_tx_rate",
+      "wan_ip": "sensor.virgin_hub_wan_ipv4",
+      "dl": "sensor.speedtest_download",
+      "ul": "sensor.speedtest_upload",
+      "ping": "sensor.speedtest_ping",
+      "wan4g_rx": "sensor.openwrt_hsq_wan4g_rx_rate",
+      "wan4g_tx": "sensor.openwrt_hsq_wan4g_tx_rate",
+      "owrt_up": "sensor.openwrt_hsq_uptime",
+      "virgin_up": "sensor.virgin_hub_fibre_up_since",
+      "wan4g_loss": "sensor.openwrt_hsq_mwan_wan4g_packet_loss",
+      "owrt_load": "sensor.openwrt_hsq_load_1m",
+      "ha_mem": "sensor.system_monitor_memory_use_percent",
+      "owrt_cpu": "sensor.openwrt_hsq_cpu_usage",
+      "owrt_mem": "sensor.openwrt_hsq_memory_usage",
+      "owrt_reboot": "binary_sensor.openwrt_hsq_reboot_required",
+      "wan_avail": "sensor.openwrt_hsq_wan_online_ratio",
+      "wan4g_avail": "sensor.openwrt_hsq_wan4g_online_ratio",
+      "avail_since": "sensor.openwrt_hsq_wan_online_ratio|coverage_start",
+      "virgin_fibre": "binary_sensor.virgin_hub_fibre",
+      "virgin_rx_dbm": "sensor.virgin_hub_rx_power_dbm",
+      "virgin_tx_dbm": "sensor.virgin_hub_tx_power_dbm",
+      "lte_ip": "sensor.alcatel_modem_network",
+      "lte_op": "sensor.alcatel_modem_network|operator",
+      "lte_rsrp": "sensor.alcatel_modem_network|rsrp",
+      "lte_sinr": "sensor.alcatel_modem_network|sinr",
+      "lte_bars": "sensor.alcatel_modem_network|signal_strength",
+      "lte_up": "sensor.alcatel_modem_network|connection_time_seconds",
+      "lte_sms": "sensor.alcatel_modem_sms",
+      "speed_srv": "sensor.speedtest_download|server_name",
+      "speed_t": "sensor.speedtest_download|last_changed"
+    }
+  },
+  "power_keys": [
+    "srv_w"
+  ],
+  "power_names": [
+    "dell"
+  ],
+  "energy_keys": [
+    "srv_kwh"
+  ],
+  "backlight": {
+    "dim": 1,
+    "bright": 200,
+    "off_from": 0,
+    "off_to": 7,
+    "wake_seconds": 30,
+    "touch_dev": "/dev/input/event2",
+    "dim_overlay": 0.6
+  },
+  "link_names": {
+    "wan": "Fiber",
+    "wan4g": "4G"
+  },
+  "guest_mem": {"homeassistant": "ha_mem"},
+  "server_name": "Dell OptiPlex 5090 SFF"
+}
