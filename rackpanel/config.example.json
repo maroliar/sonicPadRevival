@@ -21,9 +21,9 @@
       "wan_rx": "sensor.openwrt_hsq_wan_rx_rate",
       "wan_tx": "sensor.openwrt_hsq_wan_tx_rate",
       "wan_ip": "sensor.virgin_hub_wan_ipv4",
-      "dl": "sensor.speedtest_download",
-      "ul": "sensor.speedtest_upload",
-      "ping": "sensor.speedtest_ping",
+      "dl": "sensor.speedtest_ookla_download",
+      "ul": "sensor.speedtest_ookla_upload",
+      "ping": "sensor.speedtest_ookla_ping",
       "wan4g_rx": "sensor.openwrt_hsq_wan4g_rx_rate",
       "wan4g_tx": "sensor.openwrt_hsq_wan4g_tx_rate",
       "owrt_up": "sensor.openwrt_hsq_uptime",
@@ -47,8 +47,8 @@
       "lte_bars": "sensor.alcatel_modem_network|signal_strength",
       "lte_up": "sensor.alcatel_modem_network|connection_time_seconds",
       "lte_sms": "sensor.alcatel_modem_sms",
-      "speed_srv": "sensor.speedtest_download|server_name",
-      "speed_t": "sensor.speedtest_download|last_changed"
+      "speed_srv": "sensor.speedtest_ookla_server",
+      "speed_t": "sensor.speedtest_ookla_last_test"
     }
   },
   "power_keys": [
